@@ -1,0 +1,6 @@
+Seri,n,ADF stat,p ADF,lag ADF,KPSS stat,p KPSS,Kesimpulan
+Asli,68,-2.216,0.2007,11,0.1,0.1,Hasil uji tidak sepakat
+Log,68,-2.04,0.2692,11,0.133,0.1,Hasil uji tidak sepakat
+"Log, d=1",67,-6.847,0.0,11,0.5,0.0417,Hasil uji tidak sepakat
+"Log, D=1 (s=12)",56,-8.73,0.0,0,0.129,0.1,Stasioner
+"Log, d=1 & D=1",55,-4.379,0.0003,9,0.5,0.0417,Hasil uji tidak sepakat
